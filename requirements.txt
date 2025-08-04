@@ -1,0 +1,8 @@
+sounddevice
+librosa
+numpy
+scipy
+soundfile
+pydub
+matplotlib
+pillow
